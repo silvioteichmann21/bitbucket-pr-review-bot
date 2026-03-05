@@ -4,15 +4,15 @@ A simple Docker-based automation service that receives Bitbucket pull request we
 
 ## Features
 
-- 🔗 Receives Bitbucket PR creation webhooks
-- 🔒 Webhook signature validation & workspace restriction (xriopteam)
-- 📦 Automatically clones repositories if not already present
-- 🔄 Updates existing repositories before processing
-- 🤖 Processes PR data with Claude CLI (`--dangerously-skip-permissions`)
-- 🐳 Fully containerized with Docker
-- ⚡ Express.js REST API
-- 📝 Easy configuration with environment variables
-- 📊 Prometheus metrics integration for monitoring
+-  Receives Bitbucket PR creation webhooks
+-  Webhook signature validation & workspace restriction (xriopteam)
+-  Automatically clones repositories if not already present
+-  Updates existing repositories before processing
+-  Processes PR data with Claude CLI (`--dangerously-skip-permissions`)
+-  Fully containerized with Docker
+-  Express.js REST API
+-  Easy configuration with environment variables
+-  Prometheus metrics integration for monitoring
 
 ## Prerequisites
 
@@ -38,9 +38,9 @@ docker-compose up -d
 
 ### What You Need
 
-- ✅ Docker and Docker Compose installed
-- ✅ Bitbucket repository with webhook access
-- ✅ Claude CLI installed globally: `npm install -g @anthropic-ai/claude-code`
+-  Docker and Docker Compose installed
+-  Bitbucket repository with webhook access
+-  Claude CLI installed globally: `npm install -g @anthropic-ai/claude-code`
 
 ### Configure Bitbucket Webhook
 
